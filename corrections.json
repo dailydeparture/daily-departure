@@ -2404,6 +2404,249 @@
    ],
    "name": "Walt Disney World",
    "tier": 1
+  },
+  {
+   "q": "F45",
+   "inputs": [
+    "come fly with me"
+   ],
+   "name": "Come Fly with Me",
+   "tier": 3
+  },
+  {
+   "q": "F45",
+   "inputs": [
+    "airline"
+   ],
+   "name": "Airline",
+   "tier": 4
+  },
+  {
+   "q": "F45",
+   "inputs": [
+    "airpor"
+   ],
+   "name": "Airport",
+   "tier": 3
+  },
+  {
+   "q": "E123",
+   "inputs": [
+    "trolleys",
+    "remove trolleys"
+   ],
+   "name": "Lighter trolleys",
+   "tier": 1
+  },
+  {
+   "q": "E123",
+   "inputs": [
+    "altitude"
+   ],
+   "name": "Flying higher",
+   "tier": 3
+  },
+  {
+   "q": "E123",
+   "inputs": [
+    "speed"
+   ],
+   "name": "Fly slower",
+   "tier": 2
+  },
+  {
+   "q": "E123",
+   "inputs": [
+    "coloured white"
+   ],
+   "name": "Lighter paint",
+   "tier": 4
+  },
+  {
+   "q": "D33",
+   "inputs": [
+    "volcanic storm",
+    "volcanic loghtnigg"
+   ],
+   "name": "Volcanic ash",
+   "tier": 3
+  },
+  {
+   "q": "E101",
+   "inputs": [
+    "security tag"
+   ],
+   "name": "Seals",
+   "tier": 4
+  },
+  {
+   "q": "E101",
+   "inputs": [
+    "gash cart"
+   ],
+   "name": "Waste cart",
+   "tier": 4
+  },
+  {
+   "q": "E101",
+   "inputs": [
+    "mug"
+   ],
+   "name": "Cups",
+   "tier": 1
+  },
+  {
+   "q": "E101",
+   "inputs": [
+    "salt"
+   ],
+   "name": "Salt and pepper",
+   "tier": 3
+  },
+  {
+   "q": "E101",
+   "inputs": [
+    "coke"
+   ],
+   "name": "Soft drinks",
+   "tier": 2
+  },
+  {
+   "q": "E36",
+   "inputs": [
+    "business flex",
+    "businesz clex"
+   ],
+   "name": "Flexible",
+   "tier": 2
+  },
+  {
+   "q": "E36",
+   "inputs": [
+    "booking class e"
+   ],
+   "name": "E",
+   "tier": 2
+  },
+  {
+   "q": "H150",
+   "inputs": [
+    "air sickness",
+    "sick",
+    "vokit"
+   ],
+   "name": "Air sickness",
+   "tier": 3
+  },
+  {
+   "q": "H150",
+   "inputs": [
+    "punctuality"
+   ],
+   "name": "Delays",
+   "tier": 1
+  },
+  {
+   "q": "E39",
+   "inputs": [
+    "airfeild manager",
+    "airfield manager vehicle"
+   ],
+   "name": "Airfield operations vehicle",
+   "tier": 5
+  },
+  {
+   "q": "E39",
+   "inputs": [
+    "baggage"
+   ],
+   "name": "Baggage cart",
+   "tier": 1
+  },
+  {
+   "q": "B61",
+   "inputs": [
+    "peruvian airlines"
+   ],
+   "name": "Peruvian Airlines",
+   "tier": 4
+  },
+  {
+   "q": "F109",
+   "inputs": [
+    "pensacola beach",
+    "pensacloa"
+   ],
+   "name": "Pensacola Beach Air Show",
+   "tier": 5
+  },
+  {
+   "q": "G140",
+   "inputs": [
+    "earthshot",
+    "earthshot and also african wildlife foundation"
+   ],
+   "name": "The Earthshot Prize",
+   "tier": 3
+  },
+  {
+   "q": "G140",
+   "inputs": [
+    "african wildlife foundation"
+   ],
+   "name": "African Wildlife Foundation",
+   "tier": 5
+  },
+  {
+   "q": "G48",
+   "inputs": [
+    "seattle first",
+    "seattle"
+   ],
+   "name": "Seattle lounge",
+   "tier": 5
+  },
+  {
+   "q": "G48",
+   "inputs": [
+    "dubai"
+   ],
+   "name": "Dubai lounge",
+   "tier": 4
+  },
+  {
+   "q": "G48",
+   "inputs": [
+    "aberdeen"
+   ],
+   "name": "Aberdeen lounge",
+   "tier": 5
+  },
+  {
+   "q": "G48",
+   "inputs": [
+    "miami"
+   ],
+   "name": "Miami lounge",
+   "tier": 4
+  },
+  {
+   "q": "G48",
+   "inputs": [
+    "concorde",
+    "concorde hesthrow",
+    "concorde lhr"
+   ],
+   "name": "Concorde Room",
+   "tier": 1
+  },
+  {
+   "q": "G48",
+   "inputs": [
+    "south gallerie"
+   ],
+   "name": "Galleries Club",
+   "tier": 1
   }
  ]
 }
