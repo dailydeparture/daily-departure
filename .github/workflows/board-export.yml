@@ -1,0 +1,14 @@
+name: Leaderboard export
+on: workflow_dispatch
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pull every day's leaderboard
+        run: |
+          URL=$(grep -o "https://[a-z]*\.supabase\.co" index.html | head -1)
+          KEY=$(grep -o "key:'[^']*'" index.html | head -1 | cut -d"'" -f2)
+          for d in $(seq 1 25); do
+            curl -s -X POST "$URL/rest/v1/rpc/day_board" -H "apikey: $KEY" -H "Content-Type: application/json" -d "{\"p_day\":$d,\"p_player\":\"00000000-0000-0000-0000-000000000000\"}" | python3 -c "import sys,json;d=json.load(sys.stdin);rows=d if isinstance(d,list) else d.get('rows',d.get('board',[]));print('DAY $d', json.dumps(rows))"
+          done
