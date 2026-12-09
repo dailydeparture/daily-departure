@@ -2647,6 +2647,632 @@
    ],
    "name": "Galleries Club",
    "tier": 1
+  },
+  {
+   "q": "E100",
+   "inputs": [
+    "farting",
+    "farting"
+   ],
+   "name": "Farting",
+   "tier": 2
+  },
+  {
+   "q": "E100",
+   "inputs": [
+    "chatty in the galley",
+    "talking in the gally",
+    "talking"
+   ],
+   "name": "Hanging around the galley",
+   "tier": 3
+  },
+  {
+   "q": "E100",
+   "inputs": [
+    "smelling bad"
+   ],
+   "name": "Body odour",
+   "tier": 3
+  },
+  {
+   "q": "E100",
+   "inputs": [
+    "asking again what the food choice is"
+   ],
+   "name": "Asking what's for dinner",
+   "tier": 4
+  },
+  {
+   "q": "E100",
+   "inputs": [
+    "picking your nose, asking for another drink, asking for more food"
+   ],
+   "name": "Picking your nose",
+   "tier": 4
+  },
+  {
+   "q": "E94",
+   "inputs": [
+    "inflight manager",
+    "ifm",
+    "inflightmanager"
+   ],
+   "name": "Inflight service manager",
+   "tier": 4
+  },
+  {
+   "q": "E94",
+   "inputs": [
+    "in flight lead",
+    "flight lead"
+   ],
+   "name": "Lead flight attendant",
+   "tier": 4
+  },
+  {
+   "q": "E95",
+   "inputs": [
+    "toilet",
+    "toilet seat"
+   ],
+   "name": "Toilet seat",
+   "tier": 5
+  },
+  {
+   "q": "E91",
+   "inputs": [
+    "kosh"
+   ],
+   "name": "Kosher meal",
+   "tier": 4
+  },
+  {
+   "q": "E91",
+   "inputs": [
+    "seabass"
+   ],
+   "name": "Fish",
+   "tier": 2
+  },
+  {
+   "q": "E91",
+   "inputs": [
+    "amouse bouche",
+    "amouse",
+    "amous"
+   ],
+   "name": "Amuse-bouche",
+   "tier": 4
+  },
+  {
+   "q": "E96",
+   "inputs": [
+    "candle"
+   ],
+   "name": "Candles",
+   "tier": 4
+  },
+  {
+   "q": "E96",
+   "inputs": [
+    "bath bombs"
+   ],
+   "name": "Bath products",
+   "tier": 4
+  },
+  {
+   "q": "E96",
+   "inputs": [
+    "christmas toys"
+   ],
+   "name": "Toys",
+   "tier": 3
+  },
+  {
+   "q": "E96",
+   "inputs": [
+    "paddington bear"
+   ],
+   "name": "Teddy bear",
+   "tier": 4
+  },
+  {
+   "q": "E96",
+   "inputs": [
+    "rolex"
+   ],
+   "name": "Watch",
+   "tier": 2
+  },
+  {
+   "q": "E96",
+   "inputs": [
+    "eyeliner"
+   ],
+   "name": "Make-up",
+   "tier": 2
+  },
+  {
+   "q": "E103",
+   "inputs": [
+    "champagne pop"
+   ],
+   "name": "Champagne cork",
+   "tier": 4
+  },
+  {
+   "q": "E103",
+   "inputs": [
+    "cough"
+   ],
+   "name": "Coughing",
+   "tier": 2
+  },
+  {
+   "q": "E103",
+   "inputs": [
+    "crisps"
+   ],
+   "name": "Crisp packets",
+   "tier": 4
+  },
+  {
+   "q": "E125",
+   "inputs": [
+    "linen"
+   ],
+   "name": "Linen",
+   "tier": 3
+  },
+  {
+   "q": "E121",
+   "inputs": [
+    "lanzag",
+    "lazar"
+   ],
+   "name": "LanzaJet",
+   "tier": 2
+  },
+  {
+   "q": "E121",
+   "inputs": [
+    "ecoceres"
+   ],
+   "name": "EcoCeres",
+   "tier": 5
+  },
+  {
+   "q": "E122",
+   "inputs": [
+    "corn"
+   ],
+   "name": "Ethanol",
+   "tier": 3
+  },
+  {
+   "q": "F107",
+   "inputs": [
+    "come flynwotj m e"
+   ],
+   "name": "Come Fly with Me",
+   "tier": 1
+  },
+  {
+   "q": "F107",
+   "inputs": [
+    "airplane part ii"
+   ],
+   "name": "Airplanes",
+   "tier": 2
+  },
+  {
+   "q": "F108",
+   "inputs": [
+    "scottish",
+    "edinburgh"
+   ],
+   "name": "National Museum of Flight",
+   "tier": 3
+  },
+  {
+   "q": "F108",
+   "inputs": [
+    "biggin hill"
+   ],
+   "name": "Spitfire and Hurricane Memorial Museum",
+   "tier": 4
+  },
+  {
+   "q": "A01",
+   "inputs": [
+    "vickers viscount"
+   ],
+   "name": "Vickers Viscount",
+   "tier": 4
+  },
+  {
+   "q": "A01",
+   "inputs": [
+    "vickers vimy"
+   ],
+   "name": "Vickers Vimy",
+   "tier": 5
+  },
+  {
+   "q": "A01",
+   "inputs": [
+    "constellation"
+   ],
+   "name": "Lockheed Constellation",
+   "tier": 4
+  },
+  {
+   "q": "A01",
+   "inputs": [
+    "grob tutor"
+   ],
+   "name": "Grob Tutor",
+   "tier": 5
+  },
+  {
+   "q": "A01",
+   "inputs": [
+    "bulldog"
+   ],
+   "name": "Scottish Aviation Bulldog",
+   "tier": 5
+  },
+  {
+   "q": "A01",
+   "inputs": [
+    "e170"
+   ],
+   "name": "Embraer E170",
+   "tier": 4
+  },
+  {
+   "q": "A07",
+   "inputs": [
+    "rivet joint"
+   ],
+   "name": "RC-135 Rivet Joint",
+   "tier": 5
+  },
+  {
+   "q": "A07",
+   "inputs": [
+    "globemaster"
+   ],
+   "name": "C-17 Globemaster III",
+   "tier": 3
+  },
+  {
+   "q": "A12",
+   "inputs": [
+    "vulcan",
+    "vulcan bomber"
+   ],
+   "name": "Vulcan XH558",
+   "tier": 3
+  },
+  {
+   "q": "A12",
+   "inputs": [
+    "rivette joint"
+   ],
+   "name": "Rivet Joint",
+   "tier": 5
+  },
+  {
+   "q": "A58",
+   "inputs": [
+    "messaschit",
+    "messaschmit"
+   ],
+   "name": "Messerschmitt Bf 109",
+   "tier": 2
+  },
+  {
+   "q": "B16",
+   "inputs": [
+    "klm cargo"
+   ],
+   "name": "KLM Cargo",
+   "tier": 4
+  },
+  {
+   "q": "B16",
+   "inputs": [
+    "ethiopia airlines",
+    "ethiopia"
+   ],
+   "name": "Ethiopian Cargo",
+   "tier": 4
+  },
+  {
+   "q": "B17",
+   "inputs": [
+    "astana"
+   ],
+   "name": "Air Astana",
+   "tier": 4
+  },
+  {
+   "q": "B17",
+   "inputs": [
+    "air north korea",
+    "north korean airways"
+   ],
+   "name": "Air Koryo",
+   "tier": 5
+  },
+  {
+   "q": "B17",
+   "inputs": [
+    "east china",
+    "east china airways",
+    "east chinese"
+   ],
+   "name": "China Eastern",
+   "tier": 3
+  },
+  {
+   "q": "B17",
+   "inputs": [
+    "jetstar"
+   ],
+   "name": "Jetstar Asia",
+   "tier": 4
+  },
+  {
+   "q": "B17",
+   "inputs": [
+    "jetstar pacific"
+   ],
+   "name": "Jetstar Pacific",
+   "tier": 5
+  },
+  {
+   "q": "B59",
+   "inputs": [
+    "hungair",
+    "hungarian"
+   ],
+   "name": "Malév",
+   "tier": 5
+  },
+  {
+   "q": "B59",
+   "inputs": [
+    "widero"
+   ],
+   "name": "Widerøe",
+   "tier": 5
+  },
+  {
+   "q": "B59",
+   "inputs": [
+    "buzz"
+   ],
+   "name": "Buzz",
+   "tier": 5
+  },
+  {
+   "q": "B68",
+   "inputs": [
+    "qatar",
+    "qatar airways",
+    "qstar"
+   ],
+   "name": "Qatar Airways",
+   "tier": 2
+  },
+  {
+   "q": "C22",
+   "inputs": [
+    "biggin hill"
+   ],
+   "name": "London Biggin Hill (BQH)",
+   "tier": 4
+  },
+  {
+   "q": "C22",
+   "inputs": [
+    "bonaire",
+    "bonnaire"
+   ],
+   "name": "Flamingo (BON)",
+   "tier": 5
+  },
+  {
+   "q": "C25",
+   "inputs": [
+    "national",
+    "national washington"
+   ],
+   "name": "Washington Reagan",
+   "tier": 3
+  },
+  {
+   "q": "C74",
+   "inputs": [
+    "st johns"
+   ],
+   "name": "Antigua",
+   "tier": 3
+  },
+  {
+   "q": "C74",
+   "inputs": [
+    "tabago"
+   ],
+   "name": "Tobago",
+   "tier": 4
+  },
+  {
+   "q": "C76",
+   "inputs": [
+    "egha"
+   ],
+   "name": "EGHA – Compton Abbas",
+   "tier": 5
+  },
+  {
+   "q": "C76",
+   "inputs": [
+    "egla"
+   ],
+   "name": "EGLA – Bodmin",
+   "tier": 5
+  },
+  {
+   "q": "D78",
+   "inputs": [
+    "step descent"
+   ],
+   "name": "Step descent",
+   "tier": 5
+  },
+  {
+   "q": "D78",
+   "inputs": [
+    "chocks on",
+    "on stand"
+   ],
+   "name": "On stand",
+   "tier": 4
+  },
+  {
+   "q": "D78",
+   "inputs": [
+    "pre flight checks"
+   ],
+   "name": "Pre-flight",
+   "tier": 2
+  },
+  {
+   "q": "D81",
+   "inputs": [
+    "autopilot"
+   ],
+   "name": "Autopilot status",
+   "tier": 5
+  },
+  {
+   "q": "D86",
+   "inputs": [
+    "hold point",
+    "hold point light"
+   ],
+   "name": "Holding point",
+   "tier": 3
+  },
+  {
+   "q": "D86",
+   "inputs": [
+    "hold short",
+    "holding ahort"
+   ],
+   "name": "Hold short sign",
+   "tier": 4
+  },
+  {
+   "q": "D87",
+   "inputs": [
+    "as we approach the destinatio",
+    "awe will shortly be arriving"
+   ],
+   "name": "We will shortly be landing",
+   "tier": 3
+  },
+  {
+   "q": "D88",
+   "inputs": [
+    "grounding"
+   ],
+   "name": "Static grounding",
+   "tier": 5
+  },
+  {
+   "q": "D88",
+   "inputs": [
+    "external check",
+    "aircraft damage check"
+   ],
+   "name": "Walkaround",
+   "tier": 2
+  },
+  {
+   "q": "D88",
+   "inputs": [
+    "unload luggage"
+   ],
+   "name": "Baggage unloading",
+   "tier": 1
+  },
+  {
+   "q": "D88",
+   "inputs": [
+    "restock",
+    "restock drinks",
+    "restock food"
+   ],
+   "name": "Catering",
+   "tier": 1
+  },
+  {
+   "q": "G131",
+   "inputs": [
+    "bag tags",
+    "name tags",
+    "bagagge tag",
+    "tag"
+   ],
+   "name": "Luggage tags",
+   "tier": 3
+  },
+  {
+   "q": "G135",
+   "inputs": [
+    "brompton cemetrey"
+   ],
+   "name": "Brompton Cemetery",
+   "tier": 5
+  },
+  {
+   "q": "G135",
+   "inputs": [
+    "reservoir"
+   ],
+   "name": "Reservoirs",
+   "tier": 4
+  },
+  {
+   "q": "G140",
+   "inputs": [
+    "inicef"
+   ],
+   "name": "Change for Good",
+   "tier": 2
+  },
+  {
+   "q": "A05",
+   "inputs": [
+    "first aide kit",
+    "first aide kite"
+   ],
+   "name": "First aid kit",
+   "tier": 3
+  },
+  {
+   "q": "A05",
+   "inputs": [
+    "crowbar",
+    "jimmy"
+   ],
+   "name": "Crowbar",
+   "tier": 5
   }
  ]
 }
