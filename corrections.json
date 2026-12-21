@@ -3273,6 +3273,380 @@
    ],
    "name": "Crowbar",
    "tier": 5
+  },
+  {
+   "q": "G46",
+   "name": "Riga",
+   "tier": 3,
+   "inputs": [
+    "riga"
+   ]
+  },
+  {
+   "q": "G46",
+   "name": "Tromsø",
+   "tier": 3,
+   "inputs": [
+    "tromso"
+   ]
+  },
+  {
+   "q": "G46",
+   "name": "Kuala Lumpur",
+   "tier": 4,
+   "inputs": [
+    "kul",
+    "kula lumpa"
+   ]
+  },
+  {
+   "q": "D79",
+   "name": "7500",
+   "tier": 1,
+   "inputs": [
+    "hyjack"
+   ]
+  },
+  {
+   "q": "B160",
+   "name": "Circle",
+   "tier": 2,
+   "inputs": [
+    "red dot"
+   ]
+  },
+  {
+   "q": "B160",
+   "name": "Coat of arms",
+   "tier": 4,
+   "inputs": [
+    "crest"
+   ]
+  },
+  {
+   "q": "H146",
+   "name": "AMT",
+   "tier": 4,
+   "inputs": [
+    "amt"
+   ]
+  },
+  {
+   "q": "E90",
+   "name": "Coca-Cola",
+   "tier": 1,
+   "inputs": [
+    "cole"
+   ]
+  },
+  {
+   "q": "E90",
+   "name": "Tomato juice",
+   "tier": 1,
+   "inputs": [
+    "toma"
+   ]
+  },
+  {
+   "q": "E90",
+   "name": "Whispering Angel",
+   "tier": 4,
+   "inputs": [
+    "whispering angel"
+   ]
+  },
+  {
+   "q": "E90",
+   "name": "Wine",
+   "tier": 1,
+   "inputs": [
+    "rock angel"
+   ]
+  },
+  {
+   "q": "E90",
+   "name": "Elderflower pressé",
+   "tier": 3,
+   "inputs": [
+    "elderflower"
+   ]
+  },
+  {
+   "q": "E90",
+   "name": "Orangina",
+   "tier": 4,
+   "inputs": [
+    "orangina",
+    "orangija"
+   ]
+  },
+  {
+   "q": "E90",
+   "name": "Bloody Mary mix",
+   "tier": 4,
+   "inputs": [
+    "bloody mary (feedback: wrong cabin)"
+   ]
+  },
+  {
+   "q": "E104",
+   "name": "Honeymoon",
+   "tier": 2,
+   "inputs": [
+    "married",
+    "engaged"
+   ]
+  },
+  {
+   "q": "E104",
+   "name": "Ask nicely",
+   "tier": 1,
+   "inputs": [
+    "begging"
+   ]
+  },
+  {
+   "q": "E104",
+   "name": "Gifts for the crew",
+   "tier": 3,
+   "inputs": [
+    "chocolates",
+    "chocolate",
+    "sweets",
+    "gift",
+    "gifts for crew"
+   ]
+  },
+  {
+   "q": "E42",
+   "name": "Pets",
+   "tier": 3,
+   "inputs": [
+    "dog",
+    "pet",
+    "animals"
+   ]
+  },
+  {
+   "q": "E42",
+   "name": "Large power bank",
+   "tier": 4,
+   "inputs": [
+    "portable charger",
+    "charging pack"
+   ]
+  },
+  {
+   "q": "E42",
+   "name": "Corrosive substances",
+   "tier": 5,
+   "inputs": [
+    "sulphuric acid"
+   ]
+  },
+  {
+   "q": "E42",
+   "name": "Endangered wildlife products",
+   "tier": 4,
+   "inputs": [
+    "rhino horn",
+    "wildlife trafficking"
+   ]
+  },
+  {
+   "q": "E125",
+   "name": "Linen",
+   "tier": 3,
+   "inputs": [
+    "headrests"
+   ]
+  },
+  {
+   "q": "E34",
+   "name": "Eye mask",
+   "tier": 2,
+   "inputs": [
+    "blindfold"
+   ]
+  },
+  {
+   "q": "E40",
+   "name": "Green taxiing",
+   "tier": 2,
+   "inputs": [
+    "one engine push back"
+   ]
+  },
+  {
+   "q": "F110",
+   "name": "Spruce Goose",
+   "tier": 2,
+   "inputs": [
+    "the goose"
+   ]
+  },
+  {
+   "q": "A159",
+   "name": "Airbus A320neo",
+   "tier": 2,
+   "inputs": [
+    "320neo",
+    "320meo"
+   ]
+  },
+  {
+   "q": "H147",
+   "name": "Hong Kong dollar",
+   "tier": 3,
+   "inputs": [
+    "hong kong dollar"
+   ]
+  },
+  {
+   "q": "H147",
+   "name": "Gibraltar pound",
+   "tier": 4,
+   "inputs": [
+    "gibraltar"
+   ]
+  },
+  {
+   "q": "H147",
+   "name": "Shekel",
+   "tier": 3,
+   "inputs": [
+    "shekl"
+   ]
+  },
+  {
+   "q": "C71",
+   "name": "Lennart Meri Tallinn (TLL)",
+   "tier": 3,
+   "inputs": [
+    "tallin",
+    "talin"
+   ]
+  },
+  {
+   "q": "D29",
+   "name": "Continue approach",
+   "tier": 4,
+   "inputs": [
+    "continue"
+   ]
+  },
+  {
+   "q": "D29",
+   "name": "Proceed direct",
+   "tier": 4,
+   "inputs": [
+    "proceed"
+   ]
+  },
+  {
+   "q": "D80",
+   "name": "Altostratus",
+   "tier": 2,
+   "inputs": [
+    "altostatos"
+   ]
+  },
+  {
+   "q": "H148",
+   "name": "Machu Picchu",
+   "tier": 1,
+   "inputs": [
+    "matchu pitchu"
+   ]
+  },
+  {
+   "q": "H148",
+   "name": "Angkor Wat",
+   "tier": 4,
+   "inputs": [
+    "anokr wat"
+   ]
+  },
+  {
+   "q": "H148",
+   "name": "Niagara Falls",
+   "tier": 3,
+   "inputs": [
+    "niahra falls"
+   ]
+  },
+  {
+   "q": "B13",
+   "name": "Airlink",
+   "tier": 4,
+   "inputs": [
+    "airlink"
+   ]
+  },
+  {
+   "q": "B13",
+   "name": "AirSWIFT",
+   "tier": 4,
+   "inputs": [
+    "airswift"
+   ]
+  },
+  {
+   "q": "B13",
+   "name": "Swiftair",
+   "tier": 4,
+   "inputs": [
+    "swift"
+   ]
+  },
+  {
+   "q": "A02",
+   "name": "Main gear",
+   "tier": 3,
+   "inputs": [
+    "boogie"
+   ]
+  },
+  {
+   "q": "A02",
+   "name": "Head-up display",
+   "tier": 4,
+   "inputs": [
+    "heads up display"
+   ]
+  },
+  {
+   "q": "A09",
+   "name": "Hawker Hunter",
+   "tier": 4,
+   "inputs": [
+    "hawker hunter"
+   ]
+  },
+  {
+   "q": "E93",
+   "name": "Do not inflate inside",
+   "tier": 3,
+   "inputs": [
+    "do not inflate life jacket inside aircraft"
+   ]
+  },
+  {
+   "q": "F114",
+   "name": "Aston Martin DBS Concorde Edition",
+   "tier": 4,
+   "inputs": [
+    "aston martin concorde edition"
+   ]
+  },
+  {
+   "q": "E119",
+   "name": "Efficient air conditioning",
+   "tier": 4,
+   "inputs": [
+    "reduce a",
+    "c (tg suggestion)"
+   ]
   }
  ]
 }
